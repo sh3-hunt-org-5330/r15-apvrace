@@ -1,1 +1,1 @@
-echo ok
+echo CTL-f50215
