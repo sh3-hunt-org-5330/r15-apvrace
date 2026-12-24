@@ -1,1 +1,1 @@
-echo ok
+echo CTL-affe3e
