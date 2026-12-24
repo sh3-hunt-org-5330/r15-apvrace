@@ -1,1 +1,1 @@
-echo ok
+echo CTL-af60bb
