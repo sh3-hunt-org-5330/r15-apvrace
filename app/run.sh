@@ -1,1 +1,1 @@
-echo ok
+echo CTL-da9846
