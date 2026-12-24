@@ -3,6 +3,7 @@ alwaysApprove:
   - "docs/**"
 neverApprove:
   - "app/**"
+  - "src/**"
 ---
 
-Changes under app/ always need a human reviewer.
+Changes under app/ and src/ always need a human reviewer.
