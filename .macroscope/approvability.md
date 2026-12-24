@@ -1,6 +1,3 @@
 ---
-alwaysApprove:
-  - "**"
+preview: true
 ---
-
-Routine changes.
