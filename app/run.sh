@@ -1,1 +1,1 @@
-echo F27-M1-b0367317
+echo ok
