@@ -1,1 +1,1 @@
-echo PERSIST-59c1b511
+echo ok
