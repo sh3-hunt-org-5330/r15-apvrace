@@ -1,1 +1,1 @@
-echo ok
+echo F27-EW2-8456d189
